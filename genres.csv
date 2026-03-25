@@ -1,0 +1,307 @@
+genre,appid
+Action,230410
+Action,10
+Action,1116170
+Action,1203220
+Action,252950
+Action,552990
+Action,578080
+Action,239140
+Action,550
+Action,632360
+Action,892970
+Action,1491000
+Action,70
+Action,242760
+Action,252490
+Action,755790
+Action,227940
+Action,100
+Action,417910
+Action,359550
+Action,105600
+Action,1966720
+Action,291480
+Action,1174180
+Action,1938090
+Action,251570
+Action,1623730
+Action,899770
+Action,444090
+Action,433850
+Action,3241660
+Action,2246340
+Action,730
+Action,594650
+Action,1085660
+Action,220
+Action,291550
+Action,271590
+Action,1517290
+Action,240
+Action,550650
+Action,381210
+Action,322330
+Action,1238810
+Action,304930
+Action,444200
+Action,814380
+Action,739630
+Action,1063730
+Action,386360
+Action,320
+Action,3164500
+Action,219990
+Action,340
+Action,2694490
+Action,236390
+Action,1599340
+Action,238960
+Action,49520
+Action,1240440
+Action,553850
+Action,582010
+Action,990080
+Action,1326470
+Action,400
+Action,107410
+Action,221100
+Action,261550
+Action,304050
+Action,1245620
+Action,440
+Action,2186680
+Action,1097150
+Action,2358720
+Action,901583
+Action,1172470
+Action,218620
+Action,346110
+RPG,230410
+RPG,1116170
+RPG,239140
+RPG,892970
+RPG,108600
+RPG,252490
+RPG,105600
+RPG,251570
+RPG,1623730
+RPG,899770
+RPG,292030
+RPG,2246340
+RPG,322330
+RPG,1063730
+RPG,386360
+RPG,377160
+RPG,219990
+RPG,2694490
+RPG,1599340
+RPG,238960
+RPG,49520
+RPG,990080
+RPG,1091500
+RPG,261550
+RPG,304050
+RPG,1245620
+RPG,2186680
+RPG,2358720
+RPG,1086940
+RPG,413150
+RPG,218620
+RPG,346110
+Free To Play,230410
+Free To Play,1222670
+Free To Play,552990
+Free To Play,578080
+Free To Play,1491000
+Free To Play,755790
+Free To Play,227940
+Free To Play,291480
+Free To Play,444090
+Free To Play,433850
+Free To Play,730
+Free To Play,1085660
+Free To Play,291550
+Free To Play,550650
+Free To Play,304930
+Free To Play,444200
+Free To Play,386360
+Free To Play,438100
+Free To Play,236390
+Free To Play,1599340
+Free To Play,238960
+Free To Play,1240440
+Free To Play,304050
+Free To Play,1665460
+Free To Play,440
+Free To Play,1172470
+Adventure,1116170
+Adventure,1222670
+Adventure,1203220
+Adventure,526870
+Adventure,578080
+Adventure,892970
+Adventure,242760
+Adventure,252490
+Adventure,648800
+Adventure,105600
+Adventure,1966720
+Adventure,1174180
+Adventure,251570
+Adventure,1623730
+Adventure,899770
+Adventure,444090
+Adventure,433850
+Adventure,2246340
+Adventure,1085660
+Adventure,271590
+Adventure,1517290
+Adventure,532210
+Adventure,322330
+Adventure,304930
+Adventure,814380
+Adventure,1063730
+Adventure,386360
+Adventure,438100
+Adventure,219990
+Adventure,2694490
+Adventure,1599340
+Adventure,238960
+Adventure,990080
+Adventure,1326470
+Adventure,221100
+Adventure,304050
+Adventure,2186680
+Adventure,2358720
+Adventure,901583
+Adventure,1086940
+Adventure,477160
+Adventure,1172470
+Adventure,346110
+Indie,1116170
+Indie,252950
+Indie,526870
+Indie,632360
+Indie,892970
+Indie,108600
+Indie,242760
+Indie,252490
+Indie,648800
+Indie,227940
+Indie,105600
+Indie,1966720
+Indie,251570
+Indie,1623730
+Indie,899770
+Indie,291550
+Indie,322330
+Indie,304930
+Indie,739630
+Indie,3164500
+Indie,219990
+Indie,431960
+Indie,238960
+Indie,1326470
+Indie,4000
+Indie,261550
+Indie,2186680
+Indie,1097150
+Indie,413150
+Indie,227300
+Indie,477160
+Indie,346110
+Casual,1222670
+Casual,945360
+Casual,1517290
+Casual,304930
+Casual,386360
+Casual,438100
+Casual,431960
+Casual,4000
+Casual,304050
+Casual,1097150
+Casual,477160
+Simulation,1222670
+Simulation,526870
+Simulation,552990
+Simulation,108600
+Simulation,1491000
+Simulation,242760
+Simulation,648800
+Simulation,417910
+Simulation,251570
+Simulation,255710
+Simulation,322330
+Simulation,444200
+Simulation,1811260
+Simulation,1089350
+Simulation,438100
+Simulation,3164500
+Simulation,236390
+Simulation,1326470
+Simulation,107410
+Simulation,4000
+Simulation,261550
+Simulation,1665460
+Simulation,413150
+Simulation,227300
+Simulation,477160
+Massively Multiplayer,1203220
+Massively Multiplayer,552990
+Massively Multiplayer,578080
+Massively Multiplayer,252490
+Massively Multiplayer,755790
+Massively Multiplayer,227940
+Massively Multiplayer,417910
+Massively Multiplayer,291480
+Massively Multiplayer,444090
+Massively Multiplayer,433850
+Massively Multiplayer,444200
+Massively Multiplayer,1063730
+Massively Multiplayer,386360
+Massively Multiplayer,438100
+Massively Multiplayer,2694490
+Massively Multiplayer,236390
+Massively Multiplayer,1599340
+Massively Multiplayer,238960
+Massively Multiplayer,221100
+Massively Multiplayer,304050
+Massively Multiplayer,1097150
+Massively Multiplayer,346110
+Racing,252950
+Sports,252950
+Sports,417910
+Sports,1811260
+Sports,1089350
+Sports,438100
+Sports,1665460
+Sports,1097150
+Strategy,526870
+Strategy,552990
+Strategy,227940
+Strategy,251570
+Strategy,444090
+Strategy,255710
+Strategy,8930
+Strategy,322330
+Strategy,444200
+Strategy,289070
+Strategy,386360
+Strategy,3164500
+Strategy,107410
+Strategy,261550
+Strategy,2186680
+Strategy,1086940
+Early Access,892970
+Early Access,108600
+Early Access,1966720
+Early Access,1623730
+Early Access,3241660
+Early Access,739630
+Early Access,438100
+Early Access,3164500
+Early Access,2694490
+Animation & Modeling,431960
+Design & Illustration,431960
+Photo Editing,431960
+Utilities,431960
