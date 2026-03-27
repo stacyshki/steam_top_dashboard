@@ -44,28 +44,47 @@ mask = games["start_dt_id"] == 2
 unique_appids = games.loc[mask, "appid"].unique()
 
 appid_to_dt_id = {}
+duplicates = {}
 
 for appid in tqdm(unique_appids, 'Processing games'):
-    release_date = fetch_release_date(int(appid))
+    appid = int(appid)
+    release_date = fetch_release_date(appid)
     
     if release_date is None or pd.isna(release_date):
         print(f"  [skip] appid={appid}: date undefined")
         continue
     
-    new_id = len(dates)
-    dates.loc[new_id] = {"date": release_date}
-    appid_to_dt_id[appid] = new_id
+    if release_date in dates.date.values:
+        duplicates[appid] = int(
+            dates[dates.date == release_date].index.values[0])
+    else:
+        new_id = len(dates)
+        dates.loc[new_id] = {"date": release_date}
+        appid_to_dt_id[appid] = new_id
+    
     time.sleep(0.3)
 
 
 def resolve_start_dt_id(row):
     if row["start_dt_id"] != 2:
         return row["start_dt_id"]
-    return appid_to_dt_id.get(row["appid"], 2)
+    
+    appid = int(row["appid"])
+    if appid in appid_to_dt_id:
+        return appid_to_dt_id[appid]
+    if appid in duplicates:
+        return duplicates[appid]
+    return 2
 
 
 games["start_dt_id"] = games.apply(resolve_start_dt_id, axis=1)
 
+full_range = pd.date_range(dates["date"].min(), dates["date"].max(), freq="D")
+missing = full_range.difference(dates["date"])
+next_id = dates.index.max() + 1
+gap_rows = pd.DataFrame({"date": missing}, index=range(next_id, next_id + len(missing)))
+dates = pd.concat([dates, gap_rows]).sort_values("date")
 dates.index.name = "id"
+
 dates.to_csv("dates.csv", index=True)
 games.to_csv("top100forever_updated.csv", index=False)
